@@ -5,11 +5,13 @@ plugins {
 }
 
 android {
-    namespace = "com.example.tala18"
+
+
+    namespace = "ir.tala18.app"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.example.tala18"
+        applicationId = "ir.tala18.app"
         minSdk = 23
         targetSdk = 35
         versionCode = 1
