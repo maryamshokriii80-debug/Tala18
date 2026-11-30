@@ -1,0 +1,16 @@
+workflows:
+  android-release:
+    name: Tala18 Android APK
+    max_build_duration: 60
+    environment:
+      android_signing:
+        - tala18_keystore
+      vars:
+        PACKAGE_NAME: "ir.tala18.app"
+      java: 17
+    scripts:
+      - name: Build signed release APK
+        script: |
+          ./gradlew --no-daemon clean assembleRelease
+    artifacts:
+      - app/build/outputs/apk/release/*.apk
